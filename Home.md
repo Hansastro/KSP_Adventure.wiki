@@ -4,8 +4,10 @@ Usefull links:
 
 List of films about Space:
 - Le voyage dans la lune (1902, Georges Méliès)
+- Destination Moon (1950, Irving Pichel)
 - 2001 Space Odyssey (1968, Stanley Kubrick)
 - Marooned (1969, John Sturges)
+- The right stuff (1983, Philip Kaufman)
 - Apollo 13 (1995, Ron Howard)
 - The Disch (2002, Rob Sitch)
 - Moon (2009, Duncan Jones)
