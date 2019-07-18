@@ -3,14 +3,21 @@ Usefull links:
 - [pyqtgraph](http://pyqtgraph.org/) (Graph with pyqt)
 
 List of films about Space:
+- Le voyage dans la lune (1902, Georges Méliès)
 - 2001 Space Odyssey (1968, Stanley Kubrick)
-- Apollo 13 (1995, Ron Howard)
 - Marooned (1969, John Sturges)
-- Hidden Figures (2016, Theodore Melfi)
-- First Man (2018, Damien Chazelle)
-- Gravity (2013, Alfonso Cuarón)
-- The Martian (2015, Ridley Scott)
+- Apollo 13 (1995, Ron Howard)
 - The Disch (2002, Rob Sitch)
-- Space Walker (2017, Dmitriy Kiselev)
-- Interstellar (2014, Christopher Nolan)
 - Moon (2009, Duncan Jones)
+- Gravity (2013, Alfonso Cuarón)
+- Interstellar (2014, Christopher Nolan)
+- The Martian (2015, Ridley Scott)
+- Hidden Figures (2016, Theodore Melfi)
+- Space Walker (2017, Dmitriy Kiselev)
+- First Man (2018, Damien Chazelle)
+
+
+
+
+
+
